@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "api": 1,
+  "author": "AgentSys examples",
+  "license": "MIT",
+  "main": "main.js",
+  "id": "graph-developer-tools",
+  "name": "Graph Developer Tools",
+  "description": "Analyze workflows and extend the editor through the public SDK.",
+  "icon": "code",
+  "capabilities": [
+    "graph.read"
+  ]
+}

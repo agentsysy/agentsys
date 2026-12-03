@@ -1,0 +1,25 @@
+{
+  "name": "agentsys-client",
+  "version": "0.1.0",
+  "description": "Independent AgentSys client",
+  "license": "UNLICENSED",
+  "bin": {
+    "agentsys-client": "cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js",
+    "build": "node tools/build.js",
+    "pretest": "node tools/build.js",
+    "prepack": "node tools/build.js",
+    "prestart": "node tools/build.js"
+  },
+  "files": [
+    "cli.js",
+    "public-files.json",
+    "dist/client/"
+  ]
+}

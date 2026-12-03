@@ -1,0 +1,23 @@
+{
+  "name": "agentsys-server",
+  "version": "0.1.0",
+  "description": "Independent AgentSys server",
+  "license": "UNLICENSED",
+  "bin": {
+    "agentsys-server": "cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js start"
+  },
+  "files": [
+    "cli.js",
+    "server/",
+    "runtime/",
+    "headless.js",
+    "api/"
+  ]
+}

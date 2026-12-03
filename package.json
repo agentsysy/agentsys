@@ -1,0 +1,15 @@
+{
+  "name": "agentsys",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AgentSys workflow editor client and graph execution server",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node .products/client/tools/build.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check .products/server/cli.js && node --check .products/client/cli.js"
+  }
+}

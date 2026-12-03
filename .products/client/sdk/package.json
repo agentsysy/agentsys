@@ -1,0 +1,10 @@
+{
+  "name": "@agentsys/plugin-sdk",
+  "version": "0.1.0",
+  "description": "Public TypeScript declarations for AgentSys client plugins. JavaScript needs no build step.",
+  "types": "agentsys-plugin.d.ts",
+  "files": [
+    "agentsys-plugin.d.ts",
+    "README.md"
+  ]
+}

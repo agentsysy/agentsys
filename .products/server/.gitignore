@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.local/
+__pycache__/
+*.py[cod]
+*.tgz
+.container-smoke.json
